@@ -19,6 +19,10 @@ class vector {
     }
 
 public:
+    vector(const size_t &size = 0) 
+    : m_size(size), m_capacity(size)
+    {}
+
     size_t size() {
         return m_size; 
     }
@@ -44,10 +48,12 @@ public:
         m_data[m_capacity] = data; 
         m_size = m_capacity; 
     }
+
+    size_t operator[](size_t i) const {
+        return m_data[i]; 
+    }
+
+    constexpr size_t operator[](const size_t i) {
+        return m_data[i]; 
+    }
 }; 
-
-int main(void) {
-
-    std::cin.get(); 
-}
-
