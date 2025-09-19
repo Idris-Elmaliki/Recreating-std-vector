@@ -1,5 +1,4 @@
 #include <iostream>
-#include <vector>
 
 class vector {
     int* m_data = nullptr; 
@@ -94,22 +93,3 @@ public:
         delete[] m_data; 
     }
 }; 
-
-int main(void) {
-    vector vec(3, 20);
-
-    std::vector<int> vec2; 
-
-    vec2.shrink_to_fit(); 
-
-    vec.push_back(4); 
-    vec.push_back(2); 
-    vec.push_back(1); 
-    vec.push_back(11); 
-    vec.pop_back(); 
-
-    for(int i = 0; i < vec.size(); i++) 
-        std::cout << vec[i] << std::endl; 
-
-    std::cin.get(); 
-}
